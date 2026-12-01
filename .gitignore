@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+release/
+build/
+
+# Vercel local project link (contains project/org IDs)
+.vercel/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editor / IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+
+# Build caches
+.vite/
+*.tsbuildinfo
+.cache/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*-debug.log*
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test / coverage output
+coverage/
+playwright-report/
+test-results/
+
+# Figma Make generated context and local agent tooling
+/.figma/design-context/
+/.plugins/
+/.opencode-skills/
+.claude-replay.*
+.tmp-*
+vite.config.*.timestamp-*

@@ -1,0 +1,10 @@
+{
+  "description": "I can’t determine the app’s purpose or audience from this request, which describes project setup and deployment verification rather than the application itself.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
