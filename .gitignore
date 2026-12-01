@@ -6,6 +6,10 @@ dist/
 release/
 build/
 
+# Release artifacts (e.g. samosaoffice-2.0.0-dist.zip)
+*-dist.zip
+*.apk
+
 # Vercel local project link (contains project/org IDs)
 .vercel/
 
